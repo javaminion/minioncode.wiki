@@ -7,7 +7,7 @@
 
 # PythonTrials
 
-* Pyhton functions that talk to external public API and parse and filter data
+* Python functions that talk to external public API and parse and filter data
 * Python functions that talk to APIs hosted on the cloud
 * Test Client that can be used for unit testing before deploying to cloud
 * GCP Could Run deployment settings for functions
