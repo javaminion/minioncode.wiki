@@ -12,7 +12,9 @@
 * Test Client that can be used for unit testing before deploying to cloud
 * GCP Could Run deployment settings for functions
 
-# demo - Sample OAuth2 integrated CRUD UI embedded into Spring-Boot to demonstrate JPA, Caching and Event Publishing/Subscribing using Websocket
+# demo
+
+* Sample OAuth2 integrated CRUD UI embedded into Spring-Boot to demonstrate JPA, Caching and Event Publishing/Subscribing using Websocket
 
 ### Technologies used:
 
@@ -25,8 +27,9 @@
 * Spring Event
 * EhCache
 
-# reportgen - Data Collection from SEC EDGAR API, Alpha Vantage API, Computation and Sample Report UI View
+# reportgen
 
+* Data Collection from SEC EDGAR API, Alpha Vantage API, Computation and Sample Report UI View
 * A Java, Spring Boot Application has been deployed to GCP Cloud using the GCP Cloud App Engine
 and is available for TEST purpose
 * Python functions are deployed to GCP Cloud using GCP Cloud Run feature and they are integrated
