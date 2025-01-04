@@ -5,14 +5,14 @@
 
 # Project List
 
-## PythonTrials
+`## PythonTrials`
 
 * Pyhton functions that talk to external public API and parse and filter data
 * Python functions that talk to APIs hosted on the cloud
 * Test Client that can be used for unit testing before deploying to cloud
 * GCP Could Run deployment settings for functions
 
-## demo - Sample OAuth2 integrated CRUD UI embedded into Spring-Boot to demonstrate JPA, Caching and Event Publishing/Subscribing using Websocket
+`## demo - Sample OAuth2 integrated CRUD UI embedded into Spring-Boot to demonstrate JPA, Caching and Event Publishing/Subscribing using Websocket`
 
 ### Technologies used:
 
@@ -25,8 +25,7 @@
 * Spring Event
 * EhCache
 
-## reportgen - Data Collection from SEC EDGAR API, Alpha Vantage API, Computation and Sample Report
-UI View
+`## reportgen - Data Collection from SEC EDGAR API, Alpha Vantage API, Computation and Sample Report UI View`
 
 * A Java, Spring Boot Application has been deployed to GCP Cloud using the GCP Cloud App Engine
 and is available for TEST purpose
@@ -45,3 +44,13 @@ have a dashboard view of the backend system
 * Sample basic computation done on few data and chart visualization of summary using JFreeChart
 * Customization of filters possible to support extensions in data collection without code change
 * Ability to view audit trail of activities that have happened per report
+
+### Technologies used:
+
+* Java
+* Spring Boot Core, MVC
+* Spring Data JPA
+* Integration to MongoDB on Atlas (GCP)
+* Thymeleaf with Bootstrap CSS
+* Integration to Python Cloud Run Functions (GCP)
+* JFreeChart
